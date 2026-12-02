@@ -1,0 +1,1 @@
+{"name":"bookly","version":"1.0.0","description":"Bookly — online bron qilish (barber, salon, ustalar uchun)","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
